@@ -1,0 +1,21 @@
+{
+  "artifacts": {
+    "findings.json": {
+      "bytes": 10605,
+      "sha256": "80f9f37a646d036fe73a38eed45343341b7d2364c435035055e2155f09fc2686"
+    },
+    "report.md": {
+      "bytes": 1955,
+      "sha256": "730e5ab75c79cb9aebf21fc1dec6de9c35aef05ba7686917969b970df600f903"
+    }
+  },
+  "created_at": "2026-12-04T11:19:42Z",
+  "engine": "parallel_runs",
+  "engine_module": "cain_a75_engines/parallelruns/engine.py",
+  "name": "Parallel Agent Run Review",
+  "note": "SHA-256 integrity record only. Not a signature, not an attestation, not a certification. For a signed record use KEYSTONE or the CAIN-42 evidence paths.",
+  "schema": "cain42.agentic75.delivery.v1",
+  "signed": false,
+  "sku": "CAIN-A75-038",
+  "status": "DELIVERABLE"
+}
